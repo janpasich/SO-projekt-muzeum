@@ -65,6 +65,6 @@ static inline bool is_free_evening(int day, int month, enum day_of_week dow)
 /* ---- Polecenia dyrektora ---- */
 #define SIG_STOP_ENTRY   SIGUSR1  /* sygnał1: wstrzymanie wpuszczania */
 #define SIG_RESUME_ENTRY SIGUSR2  /* sygnał2: wznowienie wpuszczania */
-#define SIG_EVACUATE     SIGTERM  /* sygnał3: ewakuacja */
+#define SIG_EVACUATE     SIGRTMIN  /* sygnał3: ewakuacja */
 
 #endif /* COMMON_H */
